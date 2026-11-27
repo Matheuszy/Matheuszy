@@ -36,7 +36,7 @@
 |:---:|:---:|:---:|
 | Fullstack Applications | Harness Engineering | Software Engineering |
 | React, React Native e Backend (Java / Kotlin / Python) | Graph & Loop Engineering | AI Engineering & Integration |
-| APIs e integrações | Agentes e workflows de IA | Sistemas inteligentes |
+| APIs e integrações | Agentes e workflows de IA | Sistemas inteligentes e escalavéis |
 
 </div>
 
