@@ -313,8 +313,6 @@ Monitoramento em tempo real com **Prometheus**, **Grafana** e **OpenTelemetry**
 
 <br/><br/>
 
-### 📈 Histórico de contribuições
-
 </div>
 
 <br/>
