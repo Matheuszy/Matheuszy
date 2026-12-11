@@ -315,10 +315,6 @@ Monitoramento em tempo real com **Prometheus**, **Grafana** e **OpenTelemetry**
 
 ### 📈 Histórico de contribuições
 
-<a href="https://github.com/Matheuszy">
-  Ver calendário completo de contribuições no GitHub →
-</a>
-
 </div>
 
 <br/>
